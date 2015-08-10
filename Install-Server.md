@@ -6,7 +6,6 @@
 1. User: Username to run the service as. 
 1. Password: Password for the service.
 1. Other settings are self explanatory.
-
 * run: .\build
 * run: .\build deploy-server
 
