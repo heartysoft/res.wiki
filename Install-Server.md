@@ -10,7 +10,7 @@
 * run: .\build
 * run: .\build deploy-server
 
-# Installing with custom parameters:
+# Installing with custom parameters
 * create a folder in .\env to represent the configuration. Ensure it has the same files as .\env\local. Change the values as needed.
 * run: .\build -properties "@{'env':'envname'}"
 * run: .\build deploy-server -properties "@{'env':'envname'}"
